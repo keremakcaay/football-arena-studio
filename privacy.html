@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Football Arena Studio handles local files, connected accounts and platform data.">
+  <title>Privacy Policy | Football Arena Studio</title>
+  <link rel="icon" href="football-arena-studio-icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./"><img src="football-arena-studio-icon.png" alt="" width="36" height="36">Football Arena Studio</a>
+    <nav aria-label="Main navigation"><a href="terms.html">Terms of Service</a><a href="privacy.html" aria-current="page">Privacy Policy</a></nav>
+  </header>
+  <main class="document">
+    <h1>Privacy Policy</h1>
+    <p class="date">Effective <time datetime="2026-12-07">December 7, 2026</time></p>
+    <p>This policy explains what Football Arena Studio and this website do with data. Studio is a local Windows application operated by the Ne Izledim Ben project.</p>
+    <h2>What Studio stores on your computer</h2>
+    <p>Studio stores selected fixtures, account identifiers and display information, generated videos, captions and hashtags, approvals, schedules, upload progress, error details and publication IDs and URLs. It uses local files and a SQLite database to manage files and jobs, prevent duplicates, and keep a publication history. Records remain on the device until you remove them.</p>
+    <p>OAuth credentials and upload-session details used by the YouTube integration are protected by Windows DPAPI for the local Windows account. Fixture API keys can be kept in the local <code>.env</code> file. Previously configured Instagram credentials may remain in protected local storage while Instagram is suspended.</p>
+    <h2>When data leaves your computer</h2>
+    <dl>
+      <dt>Football fixtures</dt><dd>Studio sends fixture queries and the relevant API credential to configured providers such as API-Football or football-data.org.</dd>
+      <dt>YouTube</dt><dd>When you connect your Google account, Studio uses the authorized channel identity to verify the destination. If you approve an upload, Studio sends the selected video and accompanying metadata, including visibility and any approved schedule, to YouTube. Studio also reads upload and publication status. <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</dd>
+      <dt>TikTok</dt><dd>Studio currently prepares videos and captions for manual use. It does not collect TikTok OAuth tokens or send drafts to TikTok. If you manually post through TikTok, TikTok processes the data you submit under its own policies. <a href="https://www.tiktok.com/legal/privacy-policy">TikTok Privacy Policy</a>.</dd>
+      <dt>Instagram</dt><dd>The integration is suspended. Studio does not send new videos to Meta or check publication status while it is suspended.</dd>
+    </dl>
+    <h2>This website</h2>
+    <p>These pages are hosted on GitHub Pages. They have no account login, submission forms or analytics scripts. GitHub may process technical request data such as IP addresses when it serves the site. Following an external link takes you to the linked service. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <h2>Access, deletion and revocation</h2>
+    <p>Review and edit local content in Studio. To remove local records, delete the relevant files or database from your device after backing up any data you want to keep. To disconnect YouTube locally, use Studio’s account settings. To revoke access at Google, use <a href="https://myaccount.google.com/connections">Google Account connections</a>. Existing posts and data held by a social platform can be managed through that platform. This website does not receive a copy of your local database or video library.</p>
+    <h2>Contact</h2>
+    <p>For privacy questions or requests, contact the project operator by direct message at <a href="https://www.instagram.com/neizledimben1616/">@neizledimben1616</a>. Please omit credentials and other sensitive information. If a TikTok integration becomes available, this policy will be updated to explain the data it uses before it is enabled.</p>
+  </main>
+  <footer class="site-footer"><span>Football Arena Studio</span><nav aria-label="Legal"><a href="./">Overview</a><a href="terms.html">Terms of Service</a></nav></footer>
+</body>
+</html>
